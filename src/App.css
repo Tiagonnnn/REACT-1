@@ -1,0 +1,50 @@
+#root {
+  /* Define largura máxima e centraliza o conteúdo principal da aplicação */
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  /* Estiliza o logo, define altura e padding, e prepara para animação de filtro */
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  /* Aplica sombra azul ao passar o mouse sobre o logo */
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  /* Sombra diferenciada para o logo do React */
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  /* Animação de rotação contínua para o logo */
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Só anima o logo se o usuário não preferir menos movimento */
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  /* Estilo para cartões de conteúdo */
+  padding: 2em;
+}
+
+.read-the-docs {
+  /* Cor de texto para links de documentação */
+  color: #888;
+}
